@@ -202,6 +202,26 @@ export default function Servizi() {
         </div>
       </section>
 
+      {/* Chi fa cosa: ClientiEdili e Marketing Edile */}
+      <section className="py-16 border-t border-border" aria-labelledby="chi-fa-cosa">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 id="chi-fa-cosa" className="font-display text-3xl font-bold mb-6">ClientiEdili o Marketing Edile: chi fa cosa</h2>
+          <p className="text-muted-foreground mb-4">
+            <strong className="text-foreground">ClientiEdili</strong> costruisce la presenza online dell'impresa: sito web,
+            scheda Google, SEO locale e profili social. È un lavoro con un perimetro definito, che si paga a sito approvato.
+          </p>
+          <p className="text-muted-foreground mb-4">
+            <strong className="text-foreground">Marketing Edile</strong>, dello stesso fondatore, gestisce le campagne
+            pubblicitarie che portano richieste di preventivo. Non ha canone fisso: è pagata a percentuale sulle vendite
+            generate, mentre il budget pubblicitario resta a carico dell'impresa.
+          </p>
+          <p className="text-muted-foreground">
+            Se ti serve un sito che ti faccia trovare, parti da qui. Se il sito c'è già e vuoi più richieste ogni mese,{" "}
+            <a href="https://www.marketingedile.com/prezzi" className="text-primary hover:underline">guarda come lavora Marketing Edile</a>.
+          </p>
+        </div>
+      </section>
+
       {/* Internal Links */}
       <section className="py-16 border-t border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
