@@ -9,6 +9,7 @@ import { blogContent } from "@/data/blogContent";
 import HubDiRiferimento from "@/components/HubDiRiferimento";
 import { coverSrc, onCoverError } from "@/lib/blogCover";
 import ContactFormEmbed from "@/components/ContactFormEmbed";
+import GooglePreferiti from "@/components/GooglePreferiti";
 
 // ─── FadeIn ──────────────────────────────────────────────────
 function FadeIn({ children, className = "" }: { children: React.ReactNode; className?: string; delay?: number }) {
@@ -333,6 +334,7 @@ export default function BlogPost() {
               <div className="flex items-center gap-2"><Calendar size={16} /><span>{post.date}</span></div>
               <div className="flex items-center gap-2"><Clock size={16} /><span>{post.readTime} di lettura</span></div>
             </div>
+            <GooglePreferiti />
           </div>
         </FadeIn>
       </div>
