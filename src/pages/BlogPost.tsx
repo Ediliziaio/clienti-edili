@@ -261,6 +261,8 @@ export default function BlogPost() {
 
   if (!post) return <Navigate to="/blog" replace />;
 
+  const visibleAuthor = post.editorialAuthor ?? "Team ClientiEdili";
+
   const articleJsonLd = [
     {
       "@type": "BreadcrumbList",
@@ -280,7 +282,7 @@ export default function BlogPost() {
       "dateModified": toISODate(post.updatedDate ?? post.date),
       "author": {
         "@type": "Organization",
-        "name": "ClientiEdili",
+        "name": post.editorialAuthor ?? "ClientiEdili",
         "url": "https://clientiedili.com/",
       },
       "publisher": { "@id": "https://clientiedili.com/#organization" },
@@ -330,7 +332,7 @@ export default function BlogPost() {
             </span>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.1] font-bold mt-6 mb-8">{post.title}</h1>
             <div className="flex flex-wrap items-center gap-6 text-muted-foreground text-sm border-b border-border pb-8 mb-8">
-              <div className="flex items-center gap-2"><User size={16} /><span>Team ClientiEdili</span></div>
+              <div className="flex items-center gap-2"><User size={16} /><span>{visibleAuthor}</span></div>
               <div className="flex items-center gap-2"><Calendar size={16} /><span>{post.date}</span></div>
               <div className="flex items-center gap-2"><Clock size={16} /><span>{post.readTime} di lettura</span></div>
             </div>
@@ -343,9 +345,10 @@ export default function BlogPost() {
       <FadeIn delay={0.1}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
           <div className="aspect-[21/9] rounded-2xl overflow-hidden relative">
-            <img src={coverSrc(post.slug)} onError={(e) => onCoverError(e, post.slug)} alt={post.title} fetchPriority="high" decoding="async" className="w-full h-full object-cover" />
+            <img src={coverSrc(post.slug)} onError={(e) => onCoverError(e, post.slug)} alt={post.coverAlt ?? post.title} fetchPriority="high" decoding="async" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
           </div>
+          {post.coverCaption && <p className="mt-2 text-sm text-muted-foreground">{post.coverCaption}</p>}
         </div>
       </FadeIn>
 
@@ -392,8 +395,8 @@ export default function BlogPost() {
                 <div className="flex items-center gap-4">
                   <div className="w-14 h-14 rounded-full bg-primary/20 text-primary font-bold flex items-center justify-center text-lg">CE</div>
                   <div>
-                    <p className="font-display font-bold text-lg">Team ClientiEdili</p>
-                    <p className="text-muted-foreground text-sm">Specialisti in marketing digitale per imprese edili italiane.</p>
+                    <p className="font-display font-bold text-lg">{visibleAuthor}</p>
+                    {!post.editorialAuthor && <p className="text-muted-foreground text-sm">Specialisti in marketing digitale per imprese edili italiane.</p>}
                   </div>
                 </div>
               </div>

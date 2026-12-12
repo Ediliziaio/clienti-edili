@@ -5,6 +5,9 @@ export interface BlogPost {
   metaDescription: string;
   date: string;
   updatedDate?: string;
+  editorialAuthor?: string;
+  coverAlt?: string;
+  coverCaption?: string;
   category: string;
   readTime: string;
   excerpt: string;
@@ -27,6 +30,33 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+{
+  "slug": "richieste-preventivo-edile-prima-sopralluogo",
+  "title": "Richieste di preventivo edile: cosa verificare prima del sopralluogo",
+  "metaTitle": "Richieste di preventivo edile prima del sopralluogo",
+  "metaDescription": "Cinque verifiche per decidere se fissare un sopralluogo edile, chiedere un dato o chiudere la richiesta. Con scheda, messaggi ed esempio misurabile.",
+  "date": "12 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Prima di fissare un sopralluogo, verifica lavoro, comune, tempi, accesso e dato mancante. Una scheda pratica per prendere la decisione e tenerne traccia.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Metro a nastro, scheda senza dati personali e matita su un tavolo di lavoro",
+  "coverCaption": "Immagine illustrativa generata con IA, non ritrae un caso reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-edilizia"
+  ],
+  "faqs": [
+    {
+      "q": "Quali dati chiedere prima di un sopralluogo?",
+      "a": "Servizio richiesto, comune, finestra temporale, accesso e dato che cambierà la decisione; chiedere l’indirizzo completo quando serve a organizzare la visita."
+    },
+    {
+      "q": "Come contare i sopralluoghi fissati e svolti?",
+      "a": "Tenere distinti i due stati, collegarli alla stessa richiesta e usare il medesimo periodo di osservazione."
+    }
+  ]
+},
 {
   "slug": "scheda-lavoro-realizzato-sito-impresa-edile",
   "title": "Come raccontare un lavoro realizzato sul sito dell’impresa edile",

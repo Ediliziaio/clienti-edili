@@ -3,6 +3,7 @@
   "enforcePublishedOnOrAfter": "2026-11-07",
   "requiredSlugs": [
     "brief-sito-web-impresa-edile",
-    "scheda-lavoro-realizzato-sito-impresa-edile"
+    "scheda-lavoro-realizzato-sito-impresa-edile",
+    "richieste-preventivo-edile-prima-sopralluogo"
   ]
 }
