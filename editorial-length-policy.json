@@ -4,6 +4,7 @@
   "requiredSlugs": [
     "brief-sito-web-impresa-edile",
     "scheda-lavoro-realizzato-sito-impresa-edile",
-    "richieste-preventivo-edile-prima-sopralluogo"
+    "richieste-preventivo-edile-prima-sopralluogo",
+    "follow-up-preventivo-edile-senza-risposta"
   ]
 }
