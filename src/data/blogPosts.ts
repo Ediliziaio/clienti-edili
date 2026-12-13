@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "follow-up-preventivo-edile-senza-risposta",
+  "title": "Follow-up del preventivo edile: cosa fare se il cliente non risponde",
+  "metaTitle": "Follow-up di un preventivo edile senza risposta",
+  "metaDescription": "Come ricontattare il cliente dopo un preventivo edile: tre messaggi, stati e tempi da concordare, con un esempio su otto offerte.",
+  "date": "13 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Il preventivo è già partito: verifica che sia arrivato, chiarisci una sola voce e registra il prossimo passo. Tre percorsi, messaggi ed esempio su otto offerte.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Un addetto controlla una cartella di preventivo mentre tiene il telefono su un tavolo di lavoro",
+  "coverCaption": "Immagine illustrativa generata con IA, non ritrae un caso reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-edilizia"
+  ]
+},
+{
   "slug": "richieste-preventivo-edile-prima-sopralluogo",
   "title": "Richieste di preventivo edile: cosa verificare prima del sopralluogo",
   "metaTitle": "Richieste di preventivo edile prima del sopralluogo",
