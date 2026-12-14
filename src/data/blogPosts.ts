@@ -31,6 +31,22 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "verbale-sopralluogo-edile-prima-preventivo",
+  "title": "Verbale di sopralluogo edile: cosa passare all’ufficio prima del preventivo",
+  "metaTitle": "Verbale di sopralluogo edile prima del preventivo",
+  "metaDescription": "Come passare il sopralluogo edile dal tecnico all’ufficio: misure, dati riferiti, ipotesi e punti sospesi, con un esempio di verbale per un bagno.",
+  "date": "14 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "12 min",
+  "excerpt": "Il tecnico è rientrato, il preventivo non è ancora partito. Una scheda pratica per distinguere misure, ipotesi e verifiche da assegnare.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Due persone si passano una scheda di sopralluogo sopra un tavolo con una piastrella campione",
+  "coverCaption": "Immagine illustrativa generata con IA, non ritrae un caso reale.",
+  "tags": [
+    "lead-generation-edilizia"
+  ]
+},
+{
   "slug": "cliente-preventivo-edile-piu-basso-confronto",
   "title": "Il cliente ha un preventivo edile più basso: come confrontare le offerte",
   "metaTitle": "Preventivo edile più basso: come confrontare le offerte",
