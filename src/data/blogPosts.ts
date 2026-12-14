@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "cliente-preventivo-edile-piu-basso-confronto",
+  "title": "Il cliente ha un preventivo edile più basso: come confrontare le offerte",
+  "metaTitle": "Preventivo edile più basso: come confrontare le offerte",
+  "metaDescription": "Come rispondere a un cliente che confronta due preventivi edili: lavori inclusi, esclusioni, voci da chiarire ed esempio numerico sullo stesso bagno.",
+  "date": "14 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Prima dello sconto, verifica se le due offerte consegnano lo stesso lavoro. Una scheda pratica e un esempio per spiegare la differenza.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Un artigiano e una cliente confrontano due preventivi sul tavolo di un appartamento",
+  "coverCaption": "Immagine illustrativa generata con IA, non ritrae un caso reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-edilizia"
+  ]
+},
+{
   "slug": "follow-up-preventivo-edile-senza-risposta",
   "title": "Follow-up del preventivo edile: cosa fare se il cliente non risponde",
   "metaTitle": "Follow-up di un preventivo edile senza risposta",
