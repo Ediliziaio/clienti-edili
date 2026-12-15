@@ -31,6 +31,22 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-edile-due-alternative",
+  "title": "Preventivo edile con due alternative: come presentare la scelta al cliente",
+  "metaTitle": "Preventivo edile con due alternative: guida pratica",
+  "metaDescription": "Come presentare due alternative nello stesso preventivo edile: opere comuni, voci sostituite, totali ed esempio per evitare doppi conteggi.",
+  "date": "15 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "12 min",
+  "excerpt": "Mostra cosa resta uguale, cosa cambia e quale risultato compra il cliente.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Due persone confrontano campioni di finitura in un appartamento",
+  "coverCaption": "Immagine illustrativa generata con IA, non ritrae un caso reale.",
+  "tags": [
+    "lead-generation-edilizia"
+  ]
+},
+{
   "slug": "verbale-sopralluogo-edile-prima-preventivo",
   "title": "Verbale di sopralluogo edile: cosa passare all’ufficio prima del preventivo",
   "metaTitle": "Verbale di sopralluogo edile prima del preventivo",
