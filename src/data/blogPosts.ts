@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "sopralluogo-bagno-rinviato-riprogrammare-visita",
+  "title": "Sopralluogo bagno rinviato: come fissare una nuova visita senza perdere la richiesta",
+  "metaTitle": "Sopralluogo bagno rinviato: come riprenotare la visita",
+  "metaDescription": "Come riprogrammare un sopralluogo per rifare il bagno: due orari reali, un referente, conferma al cliente e verifica delle visite svolte.",
+  "date": "17 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "10 min",
+  "excerpt": "Quando salta una visita già fissata, non perdere la richiesta. Proponi due orari, conferma quello scelto e misura i sopralluoghi svolti.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Un addetto controlla l’agenda al telefono vicino a un campione di piastrella e un metro",
+  "coverCaption": "Immagine illustrativa generata con IA, non ritrae un caso reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "sito-web-edile"
+  ]
+},
+{
   "slug": "preventivo-edile-due-alternative",
   "title": "Preventivo edile con due alternative: come presentare la scelta al cliente",
   "metaTitle": "Preventivo edile con due alternative: guida pratica",
