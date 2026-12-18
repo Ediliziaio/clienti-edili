@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-fotovoltaico-decisione-condivisa-dopo-sopralluogo",
+  "title": "Preventivo fotovoltaico: come riprendere il confronto quando si decide in due",
+  "metaTitle": "Preventivo fotovoltaico e decisione condivisa dopo la visita",
+  "metaDescription": "Dopo il sopralluogo fotovoltaico, aiuta chi decide insieme a leggere la stessa offerta: scheda breve, dubbi verificabili e un prossimo passo concordato.",
+  "date": "18 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "10 min",
+  "excerpt": "Una scheda di una pagina e un confronto breve per aiutare chi non era al sopralluogo a valutare il preventivo fotovoltaico, senza pressioni.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Due persone e un installatore esaminano lo stesso preventivo a un tavolo di casa",
+  "coverCaption": "Immagine illustrativa generata con IA, non ritrae un caso reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "fotovoltaico"
+  ]
+},
+{
   "slug": "sopralluogo-bagno-rinviato-riprogrammare-visita",
   "title": "Sopralluogo bagno rinviato: come fissare una nuova visita senza perdere la richiesta",
   "metaTitle": "Sopralluogo bagno rinviato: come riprenotare la visita",
