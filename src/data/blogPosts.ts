@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-serramenti-rifiutato-tempi-consegna",
+  "title": "Preventivo serramenti respinto per i tempi: quando ricontattare il cliente",
+  "metaTitle": "Preventivo serramenti respinto: verificare i tempi di posa",
+  "metaDescription": "Un anticipo in fabbrica non basta: verifica arrivo, squadra e fine posa prima di riaprire un preventivo serramenti rifiutato per i tempi.",
+  "date": "18 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Prima di riaprire un preventivo serramenti perso sui tempi, controlla cosa serve al cliente, quando arriva davvero il materiale e quando può finire la posa.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Campione di serramento e calendario di posa sul tavolo di uno showroom.",
+  "coverCaption": "Immagine illustrativa generata con IA, non ritrae un caso reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-serramentisti"
+  ]
+},
+{
   "slug": "preventivo-fotovoltaico-decisione-condivisa-dopo-sopralluogo",
   "title": "Preventivo fotovoltaico: come riprendere il confronto quando si decide in due",
   "metaTitle": "Preventivo fotovoltaico e decisione condivisa dopo la visita",
