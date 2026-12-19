@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-fotovoltaico-backup-blackout-utenze",
+  "title": "Backup fotovoltaico nel preventivo: come spiegare quali utenze restano alimentate",
+  "metaTitle": "Backup fotovoltaico nel preventivo: cosa resta acceso?",
+  "metaDescription": "Dopo il preventivo fotovoltaico, chiarisci quali utenze sono incluse nel backup, quali sono escluse e come descrivere autonomia e commutazione senza promesse.",
+  "date": "19 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Il cliente pensa che la batteria tenga accesa tutta la casa? Chiarisci utenze comprese, escluse o da verificare prima che decida sul preventivo.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Un router e una lampada illuminata su un piano cucina, con il forno spento sullo sfondo.",
+  "coverCaption": "Immagine illustrativa generata con IA, non mostra un impianto reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "fotovoltaico"
+  ]
+},
+{
   "slug": "preventivo-tetto-rivisto-aggiunta-isolamento",
   "title": "Preventivo tetto rivisto: come spiegare al cliente l’aggiunta dell’isolamento",
   "metaTitle": "Preventivo tetto rivisto dopo la richiesta di isolamento",
