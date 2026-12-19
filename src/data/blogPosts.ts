@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-tetto-rivisto-aggiunta-isolamento",
+  "title": "Preventivo tetto rivisto: come spiegare al cliente l’aggiunta dell’isolamento",
+  "metaTitle": "Preventivo tetto rivisto dopo la richiesta di isolamento",
+  "metaDescription": "Come inviare un preventivo tetto rivisto dopo il sopralluogo: spiega cosa cambia con l’isolamento, indica quale versione vale per il confronto e cosa verificare.",
+  "date": "19 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Se il cliente chiede di aggiungere l’isolamento al rifacimento del tetto, chiarisci cosa cambia e quale versione del preventivo state confrontando.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Due campioni illustrativi di copertura sul banco, uno con uno strato isolante visibile sotto la tegola.",
+  "coverCaption": "Immagine illustrativa generata con IA: non rappresenta una stratigrafia di progetto né un cantiere reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-coperture-tetti"
+  ]
+},
+{
   "slug": "preventivo-serramenti-rifiutato-tempi-consegna",
   "title": "Preventivo serramenti respinto per i tempi: quando ricontattare il cliente",
   "metaTitle": "Preventivo serramenti respinto: verificare i tempi di posa",
