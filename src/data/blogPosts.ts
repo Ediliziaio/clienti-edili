@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-serramenti-ripristino-spallette-finiture",
+  "title": "Preventivo serramenti: chi ripristina le spallette dopo la posa?",
+  "metaTitle": "Preventivo serramenti: spallette e finiture dopo la posa",
+  "metaDescription": "Chiarisci, vano per vano, chi sistema il bordo e la parete dopo la posa dei serramenti. Esempio di confronto e risposta da dare al cliente.",
+  "date": "20 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Posa inclusa non vuol dire parete tinteggiata. Ecco come descrivere bordo, ripristino e responsabilità senza scoprire equivoci a lavori iniziati.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Dettaglio di una finestra con una fascia di intonaco a vista e un piccolo profilo appoggiato sul davanzale.",
+  "coverCaption": "Immagine illustrativa generata con IA: non raffigura un cantiere reale né un dettaglio esecutivo.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-serramentisti"
+  ]
+},
+{
   "slug": "preventivo-fotovoltaico-backup-blackout-utenze",
   "title": "Backup fotovoltaico nel preventivo: come spiegare quali utenze restano alimentate",
   "metaTitle": "Backup fotovoltaico nel preventivo: cosa resta acceso?",
