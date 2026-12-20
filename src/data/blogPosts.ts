@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-ristrutturazione-bagno-macerie-trasporto",
+  "title": "Preventivo ristrutturazione bagno: chi porta via le macerie?",
+  "metaTitle": "Preventivo ristrutturazione bagno: macerie, trasporto e ritiro",
+  "metaDescription": "Come spiegare al cliente se raccolta, discesa al piano strada, trasporto e conferimento delle macerie sono inclusi nel preventivo del bagno.",
+  "date": "20 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Raccolta al piano, discesa dalle scale, trasporto e conferimento non sono la stessa voce. Ecco come chiarire chi fa cosa prima di confrontare due preventivi.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Sacco per macerie con frammenti di piastrelle sul passaggio di un bagno in ristrutturazione.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-ristrutturazioni"
+  ]
+},
+{
   "slug": "preventivo-serramenti-ripristino-spallette-finiture",
   "title": "Preventivo serramenti: chi ripristina le spallette dopo la posa?",
   "metaTitle": "Preventivo serramenti: spallette e finiture dopo la posa",
