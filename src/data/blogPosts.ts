@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "sopralluogo-serramenti-accesso-referente",
+  "title": "Sopralluogo serramenti: chi apre se il cliente non può esserci?",
+  "metaTitle": "Sopralluogo serramenti: chi apre se il cliente è assente?",
+  "metaDescription": "Come confermare accesso e vani prima del sopralluogo serramenti, distinguere chi apre da chi decide e scegliere fra visita completa, parziale o rinvio.",
+  "date": "21 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Il cliente non ci sarà, ma può aprire un’altra persona. Ecco cosa verificare prima di mandare il tecnico e come gestire un sopralluogo parziale.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Una persona tiene aperta la porta di casa per un tecnico con un metro e una cartellina.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un sopralluogo reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-serramentisti"
+  ]
+},
+{
   "slug": "preventivo-ristrutturazione-bagno-macerie-trasporto",
   "title": "Preventivo ristrutturazione bagno: chi porta via le macerie?",
   "metaTitle": "Preventivo ristrutturazione bagno: macerie, trasporto e ritiro",
