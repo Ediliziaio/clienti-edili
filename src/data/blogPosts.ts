@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-fotovoltaico-aggiungere-wallbox",
+  "title": "Preventivo fotovoltaico già inviato: cosa cambia se il cliente aggiunge una wallbox?",
+  "metaTitle": "Aggiungere la wallbox al preventivo fotovoltaico già inviato",
+  "metaDescription": "Come aggiornare il preventivo fotovoltaico se il cliente chiede una wallbox: distingui predisposizione, ricarica attiva, surplus solare e lavori da verificare.",
+  "date": "21 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Il cliente vuole aggiungere una wallbox dopo il preventivo? Chiarisci quando usa l’auto, cosa cambia nell’offerta e quali lavori deve ancora verificare il tecnico.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Una wallbox con il cavo raccolto in un garage, con un’auto e due fogli appoggiati su una cartellina.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un impianto reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "fotovoltaico"
+  ]
+},
+{
   "slug": "sopralluogo-serramenti-accesso-referente",
   "title": "Sopralluogo serramenti: chi apre se il cliente non può esserci?",
   "metaTitle": "Sopralluogo serramenti: chi apre se il cliente è assente?",
