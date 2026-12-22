@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-ristrutturazione-materiali-forniti-cliente",
+  "title": "Preventivo di ristrutturazione: il cliente vuole acquistare i materiali da solo?",
+  "metaTitle": "Preventivo ristrutturazione: materiali forniti dal cliente",
+  "metaDescription": "Il cliente compra i materiali? Rivedi il preventivo di ristrutturazione, chiarisci consegna, verifiche e lavori inclusi. Esempio di confronto fra due offerte.",
+  "date": "22 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "11 min",
+  "excerpt": "Se il cliente vuole acquistare i materiali, non sottrarre subito il prezzo. Ricalcola il perimetro del preventivo, chiarisci chi organizza le consegne e confronta gli esborsi complessivi.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Un campione di piastrella su due scatole e un foglio di preventivo tenuto da un addetto alla ristrutturazione.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un cantiere o un preventivo reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-ristrutturazioni"
+  ]
+},
+{
   "slug": "preventivo-fotovoltaico-aggiungere-wallbox",
   "title": "Preventivo fotovoltaico già inviato: cosa cambia se il cliente aggiunge una wallbox?",
   "metaTitle": "Aggiungere la wallbox al preventivo fotovoltaico già inviato",
