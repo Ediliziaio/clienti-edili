@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-serramenti-sostituzione-parziale-finestre",
+  "title": "Preventivo serramenti: il cliente vuole sostituire solo alcune finestre?",
+  "metaTitle": "Preventivo serramenti: sostituzione parziale delle finestre",
+  "metaDescription": "Dopo il preventivo serramenti il cliente vuole cambiarne solo alcuni? Ricalcola aperture, voci comuni e seconda fase ipotetica senza vendere lavori non decisi.",
+  "date": "22 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "12 min",
+  "excerpt": "Il cliente vuole cambiare ora soltanto tre delle otto finestre previste? Come rivedere il prezzo, chiarire i vincoli e tenere gli altri serramenti fuori dall’ordine attuale.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Un dito indica una finestra su una semplice pianta cartacea accanto a un campione di serramento.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta una planimetria, un cliente o un preventivo reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-serramentisti"
+  ]
+},
+{
   "slug": "preventivo-ristrutturazione-materiali-forniti-cliente",
   "title": "Preventivo di ristrutturazione: il cliente vuole acquistare i materiali da solo?",
   "metaTitle": "Preventivo ristrutturazione: materiali forniti dal cliente",
