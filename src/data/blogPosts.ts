@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-fotovoltaico-canaline-vista",
+  "title": "Preventivo fotovoltaico: il cliente non vuole canaline a vista",
+  "metaTitle": "Preventivo fotovoltaico: gestire le canaline a vista",
+  "metaDescription": "Come rivedere il preventivo fotovoltaico se il cliente non vuole canaline visibili: vincoli estetici, riscontro del tecnico, finiture e confronto dei costi.",
+  "date": "23 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "13 min",
+  "excerpt": "Il cliente vuole preservare la facciata o una parete? Prima di modificare il preventivo, chiarisci il vincolo estetico e distingui le alternative verificate dalle ipotesi.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Un addetto osserva una parete del portico con una canalina discreta e un foglio in mano; sullo sfondo i pannelli fotovoltaici.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un impianto, una planimetria o un preventivo reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "fotovoltaico"
+  ]
+},
+{
   "slug": "preventivo-serramenti-sostituzione-parziale-finestre",
   "title": "Preventivo serramenti: il cliente vuole sostituire solo alcune finestre?",
   "metaTitle": "Preventivo serramenti: sostituzione parziale delle finestre",
