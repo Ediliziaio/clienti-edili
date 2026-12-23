@@ -31,6 +31,23 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-tetto-rifacimento-due-fasi",
+  "title": "Preventivo per il tetto: il cliente vuole dividere il lavoro in due fasi",
+  "metaTitle": "Preventivo rifacimento tetto in due fasi: come gestirlo",
+  "metaDescription": "Come rivedere il preventivo tetto se il cliente vuole due fasi: punto di arresto verificato, condizioni di pausa e nuovi costi. Esempio pratico.",
+  "date": "23 Dic 2026",
+  "category": "Lead Generation",
+  "readTime": "13 min",
+  "excerpt": "Il cliente vuole rifare il tetto in due momenti? Prima del nuovo prezzo, verifica quale risultato consegni alla pausa e quali costi cambiano al secondo avvio.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Campioni di tegola e ardesia con fogli di progetto e matita su un tavolo, vicino a una finestra affacciata su un tetto in tegole.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un progetto, una copertura o un preventivo reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-coperture-tetti"
+  ]
+},
+{
   "slug": "preventivo-fotovoltaico-canaline-vista",
   "title": "Preventivo fotovoltaico: il cliente non vuole canaline a vista",
   "metaTitle": "Preventivo fotovoltaico: gestire le canaline a vista",
