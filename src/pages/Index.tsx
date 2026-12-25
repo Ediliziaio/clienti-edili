@@ -12,6 +12,8 @@ const services = [
   { slug: "social-media", icon: Share2, title: "I cantieri raccontati sui social", text: "Una presenza coordinata per presentare attività, aggiornamenti e lavori attraverso Facebook e Instagram." },
 ];
 const faq = [
+  ["Cerco clienti per la mia impresa edile. Quali richieste posso ricevere?", "Dipende dal lavoro che vuoi acquisire. Se ristrutturi appartamenti, mostra un intervento nella zona servita e chiedi comune, metri quadrati, lavori previsti e periodo di avvio. Chi cerca una piccola riparazione deve capire subito se può rivolgersi a te."],
+  ["Come distinguo i contatti utili dalle semplici richieste di prezzo?", "Per ogni contatto registra se il lavoro è nella tua zona, se hai una squadra disponibile e se il cliente accetta un sopralluogo. A fine mese confronta le richieste con i preventivi inviati e i lavori firmati. Una telefonata e un messaggio per lo stesso cantiere valgono una sola opportunità."],
   ["Da dove iniziamo se non ho un sito?", "Partiamo dai servizi che offri, dalle zone in cui lavori e dai materiali disponibili. Queste informazioni servono a definire pagine, contenuti e percorso di contatto."],
   ["Potete migliorare un sito già esistente?", "La prima valutazione riguarda contenuti, navigazione, presenza sui motori di ricerca e modalità di contatto. Da qui si definiscono gli interventi pertinenti al progetto."],
   ["Cosa devo preparare per il primo confronto?", "Una descrizione dei servizi, le zone servite, i recapiti e una selezione di lavori che puoi documentare. Se hai già un sito o un profilo Google, indica anche quei collegamenti."],
