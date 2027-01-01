@@ -31,6 +31,41 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "preventivo-pompa-di-calore-dati-prima-sopralluogo",
+  "title": "Preventivo pompa di calore: quali dati chiedere quando arriva una richiesta dal sito, prima del sopralluogo",
+  "metaTitle": "Preventivo pompa di calore: dati prima del sopralluogo",
+  "metaDescription": "Il cliente chiede un preventivo per una pompa di calore? Quali dati chiedere al primo contatto, cosa lasciare al tecnico e come preparare il sopralluogo.",
+  "date": "1 Gen 2027",
+  "category": "Lead Generation",
+  "readTime": "12 min",
+  "excerpt": "Prima del sopralluogo raccogli obiettivo, impianto esistente, immobile e disponibilità. Una scheda commerciale non è una valutazione tecnica.",
+  "editorialAuthor": "Redazione Clienti Edili",
+  "coverAlt": "Tecnico con cartellina e cliente in un locale impianti, scena illustrativa di un incontro preliminare.",
+  "coverCaption": "Immagine illustrativa generata con IA: non documenta un cliente, un impianto o un appuntamento reale.",
+  "tags": [
+    "lead-generation-edilizia",
+    "marketing-impiantisti"
+  ],
+  "faqs": [
+    {
+      "q": "Quali dati chiedere per un preventivo di pompa di calore?",
+      "a": "Comune, impianto esistente se noto, ambienti interessati, esigenza e disponibilità per il sopralluogo. Consumi sintetici e documenti possono essere approfonditi successivamente."
+    },
+    {
+      "q": "Bastano i metri quadrati per scegliere la pompa di calore?",
+      "a": "No. Il dimensionamento e la fattibilità richiedono una valutazione del professionista, non una deduzione basata sulla superficie dichiarata."
+    },
+    {
+      "q": "La bolletta completa è necessaria per programmare il sopralluogo?",
+      "a": "Non necessariamente. Si possono raccogliere i dati sintetici già noti e chiedere la documentazione effettivamente necessaria in seguito."
+    },
+    {
+      "q": "Che cosa fare se il cliente non conosce l’impianto?",
+      "a": "Registrare la risposta come non nota e demandare la verifica al tecnico. Distinguere prima la richiesta di assistenza da quella di sostituzione."
+    }
+  ]
+},
+{
   "slug": "preventivo-tetto-rifacimento-due-fasi",
   "title": "Preventivo per il tetto: il cliente vuole dividere il lavoro in due fasi",
   "metaTitle": "Preventivo rifacimento tetto in due fasi: come gestirlo",
